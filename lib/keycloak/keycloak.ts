@@ -6,7 +6,7 @@ const keycloak = new Keycloak({
     "https://login.bomberosvoluntarioslb.com",
   realm: process.env.NEXT_PUBLIC_KEYCLOAK_REALM ?? "internos",
   clientId:
-    process.env.NEXT_PUBLIC_KEYCLOAK_CLIENT_ID ?? "internos-login-prueba3",
+    process.env.NEXT_PUBLIC_KEYCLOAK_CLIENT_ID ?? "login-internos",
 })
 
 let initPromise: Promise<boolean> | null = null

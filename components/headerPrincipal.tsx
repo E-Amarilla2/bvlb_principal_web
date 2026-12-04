@@ -10,9 +10,18 @@ import { LogoBVLB as Logo } from "@/components/Logos"
 
 import { Menu, X } from "lucide-react"
 
+type HeaderItem = {
+  label: string
+  href: string
+  className: string
+  onClick?: () => void
+  target?: string
+  rel?: string
+}
+
 export default function HeaderPrincipal() {
   const [drawerOpen, setDrawerOpen] = useState(false)
-  const HeaderIzquierda = [
+  const HeaderIzquierda: HeaderItem[] = [
     {
       label: "Home",
       href: urlConfig.homeUrl,
